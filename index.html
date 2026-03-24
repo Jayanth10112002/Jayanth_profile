@@ -4,30 +4,31 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jayanth Shivakumar | AI/ML Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     /* ===== RESET & BASE ===== */
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
     :root {
-      --bg: #07070f;
-      --bg2: #0e0e1a;
-      --bg3: #141426;
-      --card: #12122099;
-      --border: #ffffff12;
-      --purple: #7c3aed;
-      --purple-light: #a855f7;
-      --cyan: #06b6d4;
-      --cyan-light: #67e8f9;
-      --green: #10b981;
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --dim: #64748b;
+      --bg: #ffffff;
+      --bg2: #f4f6f9;
+      --bg3: #eaecf0;
+      --card: rgba(244,246,249,0.9);
+      --border: #d0d5dd;
+      --purple: #0a2342;
+      --purple-light: #1a4480;
+      --cyan: #2e6daa;
+      --cyan-light: #4a90c4;
+      --green: #1a6b3a;
+      --text: #1a1a2e;
+      --muted: #4a5568;
+      --dim: #718096;
       --radius: 12px;
-      --glow: 0 0 30px #7c3aed40;
-      --glow-cyan: 0 0 30px #06b6d440;
+      --glow: 0 4px 24px rgba(10,35,66,0.12);
+      --glow-cyan: 0 4px 24px rgba(46,109,170,0.12);
     }
     html { scroll-behavior: smooth; }
     body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
@@ -54,7 +55,8 @@
       z-index: 100;
       display: flex; align-items: center; justify-content: space-between;
       padding: 1rem 4rem;
-      background: rgba(7,7,15,0.85);
+      background: rgba(255,255,255,0.97);
+      border-bottom: 1px solid #d0d5dd;
       backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
       transition: padding 0.3s;
@@ -97,7 +99,7 @@
       display: inline-block;
       font-size: 0.75rem; font-weight: 700; letter-spacing: 2px;
       text-transform: uppercase; color: var(--purple-light);
-      background: #7c3aed18; border: 1px solid #7c3aed30;
+      background: #eaecf0; border: 1px solid #d0d5dd;
       padding: 0.25rem 0.875rem; border-radius: 20px; margin-bottom: 1rem;
     }
     .section-title {
@@ -122,9 +124,9 @@
     }
     .hero-badge {
       display: inline-flex; align-items: center; gap: 0.5rem;
-      background: #7c3aed18; border: 1px solid #7c3aed40;
+      background: #eaecf0; border: 1px solid #d0d5dd;
       padding: 0.375rem 1rem; border-radius: 20px;
-      font-size: 0.8rem; font-weight: 600; color: var(--purple-light);
+      font-size: 0.8rem; font-weight: 600; color: var(--purple);
       margin-bottom: 1.5rem;
     }
     .hero-badge .dot {
@@ -143,7 +145,7 @@
       letter-spacing: -2px; margin-bottom: 0.5rem;
     }
     .hero-name .grad {
-      background: linear-gradient(135deg, #fff 30%, var(--purple-light) 70%, var(--cyan));
+      background: linear-gradient(135deg, var(--purple) 20%, var(--purple-light) 60%, var(--cyan));
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
     .hero-title {
@@ -163,7 +165,7 @@
       color: white; transition: all 0.25s;
       box-shadow: var(--glow);
     }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 40px #7c3aed60; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(10,35,66,0.25); }
     .btn-secondary {
       padding: 0.75rem 1.75rem;
       background: transparent;
@@ -173,7 +175,7 @@
     }
     .btn-secondary:hover {
       border-color: var(--purple-light);
-      background: #7c3aed18;
+      background: #eaecf0;
       transform: translateY(-2px);
     }
     .hero-stats {
@@ -200,12 +202,12 @@
       border: 1px solid transparent;
     }
     .avatar-ring::before {
-      border-color: #7c3aed40;
+      border-color: rgba(26,68,128,0.3);
       animation: spin 12s linear infinite;
     }
     .avatar-ring::after {
       inset: 16px;
-      border-color: #06b6d430;
+      border-color: rgba(46,109,170,0.2);
       animation: spin 8s linear infinite reverse;
     }
     @keyframes spin { to { transform: rotate(360deg); } }
@@ -216,7 +218,7 @@
       border: 1px solid var(--border);
       display: flex; align-items: center; justify-content: center;
       font-size: 5rem;
-      box-shadow: var(--glow), inset 0 0 40px #7c3aed18;
+      box-shadow: var(--glow), inset 0 0 40px rgba(26,68,128,0.06);
     }
     .orbit-dot {
       position: absolute;
@@ -307,10 +309,10 @@
       display: flex; align-items: center; justify-content: center;
       font-size: 1.1rem;
     }
-    .skill-cat-icon.purple { background: #7c3aed20; }
-    .skill-cat-icon.cyan   { background: #06b6d420; }
-    .skill-cat-icon.green  { background: #10b98120; }
-    .skill-cat-icon.orange { background: #f59e0b20; }
+    .skill-cat-icon.purple { background: #dce3ee; }
+    .skill-cat-icon.cyan   { background: #d6e4f0; }
+    .skill-cat-icon.green  { background: #d4e8da; }
+    .skill-cat-icon.orange { background: #ece8e0; }
     .skill-cat-name { font-size: 0.95rem; font-weight: 700; }
     .skill-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
     .skill-tag {
@@ -320,16 +322,16 @@
       transition: all 0.2s;
     }
     .skill-tag.purple {
-      color: var(--purple-light); background: #7c3aed18; border-color: #7c3aed30;
+      color: #0a2342; background: #dce3ee; border-color: #b8c8dc;
     }
     .skill-tag.cyan {
-      color: var(--cyan-light); background: #06b6d418; border-color: #06b6d430;
+      color: #1a4480; background: #d6e4f0; border-color: #a8c4da;
     }
     .skill-tag.green {
-      color: #34d399; background: #10b98118; border-color: #10b98130;
+      color: #1a4a2e; background: #d4e8da; border-color: #a8ccb4;
     }
     .skill-tag.orange {
-      color: #fbbf24; background: #f59e0b18; border-color: #f59e0b30;
+      color: #3d3526; background: #ece8e0; border-color: #ccc6b8;
     }
     .skill-tag:hover { transform: translateY(-1px); filter: brightness(1.2); }
 
@@ -408,21 +410,21 @@
       width: 40px; height: 40px; border-radius: 10px;
       display: flex; align-items: center; justify-content: center;
       font-size: 1.2rem;
-      background: linear-gradient(135deg, #7c3aed20, #06b6d420);
+      background: linear-gradient(135deg, #dce3ee, #d6e4f0);
       border: 1px solid var(--border);
     }
     .pc-acc {
       font-size: 0.75rem; font-weight: 700;
-      color: var(--green); background: #10b98115;
-      border: 1px solid #10b98130; padding: 0.2rem 0.6rem; border-radius: 6px;
+      color: #1a4a2e; background: #d4e8da;
+      border: 1px solid #a8ccb4; padding: 0.2rem 0.6rem; border-radius: 6px;
     }
     .pc-title { font-size: 1rem; font-weight: 700; margin-bottom: 0.6rem; }
     .pc-desc { color: var(--muted); font-size: 0.85rem; line-height: 1.65; flex: 1; margin-bottom: 1.25rem; }
     .pc-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
     .pc-tag {
       font-size: 0.7rem; font-weight: 600;
-      color: var(--cyan-light); background: #06b6d412;
-      border: 1px solid #06b6d425; padding: 0.2rem 0.5rem; border-radius: 5px;
+      color: #1a4480; background: #d6e4f0;
+      border: 1px solid #a8c4da; padding: 0.2rem 0.5rem; border-radius: 5px;
     }
 
     /* ===== EDUCATION ===== */
@@ -451,8 +453,8 @@
       font-size: 0.75rem; font-weight: 600;
       padding: 0.2rem 0.6rem; border-radius: 6px;
     }
-    .edu-badge.gpa  { color: var(--green); background: #10b98115; border: 1px solid #10b98130; }
-    .edu-badge.year { color: var(--purple-light); background: #7c3aed15; border: 1px solid #7c3aed30; }
+    .edu-badge.gpa  { color: #1a4a2e; background: #d4e8da; border: 1px solid #a8ccb4; }
+    .edu-badge.year { color: #0a2342; background: #dce3ee; border: 1px solid #b8c8dc; }
     .edu-badge.loc  { color: var(--muted); background: var(--bg3); border: 1px solid var(--border); }
 
     /* ===== CERTIFICATIONS ===== */
@@ -495,7 +497,7 @@
     .contact-card::before {
       content: ''; position: absolute;
       inset: -1px; border-radius: 20px;
-      background: linear-gradient(135deg, #7c3aed40, transparent 50%, #06b6d440);
+      background: linear-gradient(135deg, rgba(26,68,128,0.12), transparent 50%, rgba(46,109,170,0.12));
       z-index: -1;
     }
     .contact-links {
@@ -510,7 +512,7 @@
     }
     .contact-link:hover {
       border-color: var(--purple-light);
-      background: #7c3aed18;
+      background: #eaecf0;
       transform: translateY(-2px);
     }
     .contact-link .icon { font-size: 1.1rem; }
@@ -617,7 +619,44 @@
         <div class="avatar-ring">
           <div class="orbit-dot"></div>
           <div class="orbit-dot"></div>
-          <div class="avatar-inner">&#129504;</div>
+          <div class="avatar-inner">
+            <svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Bench -->
+              <rect x="20" y="112" width="120" height="8" rx="4" fill="#1a4480"/>
+              <rect x="28" y="120" width="8" height="22" rx="3" fill="#1a4480"/>
+              <rect x="124" y="120" width="8" height="22" rx="3" fill="#1a4480"/>
+              <!-- Person body -->
+              <rect x="62" y="72" width="36" height="42" rx="8" fill="#2e6daa"/>
+              <!-- Person head -->
+              <circle cx="80" cy="58" r="16" fill="#f5cba7"/>
+              <!-- Hair -->
+              <ellipse cx="80" cy="44" rx="16" ry="8" fill="#0a2342"/>
+              <!-- Face details -->
+              <ellipse cx="74" cy="57" rx="2.5" ry="3" fill="#0a2342"/>
+              <ellipse cx="86" cy="57" rx="2.5" ry="3" fill="#0a2342"/>
+              <path d="M75 65 Q80 69 85 65" stroke="#c0895a" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              <!-- Arms -->
+              <path d="M62 82 Q44 90 50 108" stroke="#2e6daa" stroke-width="10" stroke-linecap="round" fill="none"/>
+              <path d="M98 82 Q116 90 110 108" stroke="#2e6daa" stroke-width="10" stroke-linecap="round" fill="none"/>
+              <!-- Hands -->
+              <circle cx="51" cy="109" r="5" fill="#f5cba7"/>
+              <circle cx="109" cy="109" r="5" fill="#f5cba7"/>
+              <!-- Legs -->
+              <rect x="66" y="112" width="14" height="20" rx="5" fill="#0a2342"/>
+              <rect x="80" y="112" width="14" height="20" rx="5" fill="#0a2342"/>
+              <!-- Laptop base -->
+              <rect x="44" y="104" width="72" height="10" rx="4" fill="#0a2342"/>
+              <!-- Laptop screen -->
+              <rect x="50" y="76" width="60" height="38" rx="4" fill="#0a2342"/>
+              <rect x="53" y="79" width="54" height="32" rx="2" fill="#1a4480"/>
+              <!-- Screen content (code lines) -->
+              <rect x="57" y="83" width="28" height="2.5" rx="1" fill="#4a90c4"/>
+              <rect x="57" y="88" width="20" height="2.5" rx="1" fill="#4a90c4" opacity="0.7"/>
+              <rect x="61" y="93" width="32" height="2.5" rx="1" fill="#fff" opacity="0.5"/>
+              <rect x="61" y="98" width="24" height="2.5" rx="1" fill="#4a90c4" opacity="0.6"/>
+              <rect x="57" y="103" width="18" height="2.5" rx="1" fill="#fff" opacity="0.4"/>
+            </svg>
+          </div>
           <div class="float-card fc1">
             <div class="fc-label">Best Accuracy</div>
             <div>96% Type Classification</div>
@@ -950,7 +989,7 @@
       <div class="edu-card">
         <div class="edu-icon">&#127979;</div>
         <div>
-          <div class="edu-degree">Bachelor of Science – Computer Science</div>
+          <div class="edu-degree">Master of Science – Computer Science</div>
           <div class="edu-school">Roosevelt University</div>
           <div class="edu-meta">
             <span class="edu-badge gpa">GPA: 3.87 / 4.0</span>
